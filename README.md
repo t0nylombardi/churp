@@ -1,7 +1,3 @@
->  [!CAUTION]
-> ## **Heads up**: This project is under active development. See branch [rehaul-churp-v1](https://github.com/t0nylombardi/churp/tree/rehaul-churp-v1).
-
-
 # ChrupSocial
 
 ## Build in 7 easy steps
@@ -47,8 +43,8 @@
        ```bash
        brew services start redis
        ```
-1. Install **ASDF** *(The Multiple Runtime Version Manager)* 
-  
+1. Install **ASDF** *(The Multiple Runtime Version Manager)*
+
     - Install ASDF via Homebrew
 
       `echo -e "\n. $(brew --prefix asdf)/libexec/asdf.sh" >> ${ZDOTDIR:-~}/.zshrc`
@@ -59,7 +55,7 @@
       `asdf plugin add nodejs https://github.com/asdf-vm/asdf-nodejs.git`
 
     - Install nodejs version
-    
+
       ```bash
       # Make sure to install correct version of the node. Currently the highest version that is used for Churp is 19.8.1 As of this writting the lastest version of node is 21.1.0
       asdf install nodejs 19.8.1
@@ -71,7 +67,7 @@
     `asdf plugin add ruby https://github.com/asdf-vm/asdf-ruby.git`
 
     - If you want to keep a more current version of Ruby to be the default you can so:
-  
+
     ```bash
     asdf install ruby 3.2.1
     asdf global ruby 3.2.1  #sets it as the system default
@@ -118,12 +114,12 @@
 1. Get that database ready with pre-populated data:
 
    ```bash
-   # Assuming you're still in the Churp repo 
+   # Assuming you're still in the Churp repo
    rails db:setup
    rails seed:db_populate
 
 1. Take 'er for a spin:
-  
+
   ```bash
   rails bin/dev
   ```
